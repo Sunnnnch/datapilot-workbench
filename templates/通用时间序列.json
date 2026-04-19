@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "column_rules": [],
+  "formula_rules": [],
+  "plot": {
+    "x_column": "时间",
+    "y_columns": [
+      "电压"
+    ],
+    "chart_type": "折线图",
+    "title": "时间变化",
+    "xlabel": "时间",
+    "ylabel": "数值",
+    "font_family": "Microsoft YaHei",
+    "font_size": 12,
+    "title_font_size": 14,
+    "label_font_size": 12,
+    "tick_font_size": 10,
+    "legend_font_size": 10,
+    "figure_width": 6.8,
+    "figure_height": 4.2,
+    "export_dpi": 300,
+    "export_format": "png",
+    "grid": true
+  },
+  "plots": [],
+  "aliases": "时间=时间,Time,time,t,Date,date\n电压=电压,Voltage,voltage,U,V,Volt,volt\n电流=电流,Current,current,I,A,Amp,amp\n温度=温度,Temp,temp,Temperature,temperature,T\n功率=功率,Power,power,P,W\n频率=频率,Frequency,frequency,Freq,f,Hz\n",
+  "use_aliases": true
+}
